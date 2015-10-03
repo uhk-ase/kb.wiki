@@ -17,5 +17,5 @@
 1. Open terminal
 2. Install Maven with apt: **sudo apt-get install maven** (or just "apt-get install maven" for Debian) - confirm packages to install
 3. Wait for installation
-4. Test maven - open cmd and type "mvn -v" (Maven version needs to be there)
+4. Test maven - type "mvn -v" (Maven version needs to be there)
 5. Maven is ready to go
